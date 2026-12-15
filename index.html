@@ -1,4 +1,3 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!doctype html>
 <html lang="en">
 <head>
@@ -125,6 +124,11 @@ body.login>#login{display:block}
 #l-form label{display:grid;gap:.3rem}
 #l-form [hidden]{display:none}
 #l-form input{width:100%;padding:.8rem 1rem}
+#l-dob-row{display:grid;gap:.3rem}
+#l-dob-row .dob{display:grid;grid-template-columns:1fr 1.6fr 1.2fr;gap:.5rem}
+#l-dob-row select{width:100%;border:1px solid #000;border-radius:0;padding:.8rem 2rem .8rem 1rem;font:inherit;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23000' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right .9rem center;color:#000;-webkit-appearance:none;-moz-appearance:none;appearance:none;cursor:pointer;min-width:0}
+#l-dob-row select:invalid{color:#777}
+#l-dob-row select:focus{outline:2px solid #000;outline-offset:1px}
 #l-form .chk{display:flex;gap:.6rem;align-items:center}
 #l-form .chk input{width:1.1rem;height:1.1rem;padding:0;accent-color:#000}
 #l-form .rm{justify-self:start}
@@ -174,6 +178,16 @@ nav a:not(.cart){font-size:.72rem;font-weight:500;letter-spacing:.25em;color:#44
 nav a:not(.cart):hover{color:#000;text-decoration:underline;text-underline-offset:.45em}
 nav{padding-bottom:1.6rem}
 @media(min-width:601px){nav{padding-top:1.8rem}.cart{top:1.9rem}}
+
+.sb-on{display:none} body.sb .sb-on{display:revert} body.sb .sb-off{display:none}
+#l-form,#r-form{display:grid;gap:.8rem;max-width:24rem;margin:1.5rem auto 0;text-align:left;justify-content:stretch}
+#r-form{display:none} #r-form label{display:grid;gap:.3rem} #r-form input{width:100%;padding:.8rem 1rem}
+#login.reset #l-form,#login.reset #l-switch-row{display:none} #login.reset #r-form{display:grid}
+#l-note{font-size:.85rem;color:#666;margin:0}
+#account{display:none;padding-bottom:6rem;max-width:44rem} body.account>#account{display:block}
+#account h3{margin:2rem 0 .5rem} .ord{border:1px solid #000;padding:1rem;margin:.8rem 0;display:grid;gap:.3rem}
+.ord .no{font-weight:700;letter-spacing:.08em} .ord .st{display:inline-block;border:1px solid #000;padding:.1rem .6rem;font-size:.85rem;width:max-content}
+.ord .meta{color:#555;font-size:.9rem}
 </style>
 </head>
 <body>
@@ -189,12 +203,12 @@ nav{padding-bottom:1.6rem}
 <section id="collection" class="wrap">
   <h2>Featured pieces</h2>
   <div class="grid">
-    <article class="item"><div class="art" aria-hidden="true"><span>Photo coming soon</span></div><h3>Noir Overshirt</h3><p>Heavy cotton twill, relaxed cut</p><strong>Coming soon · February 2027</strong></article>
-    <article class="item"><div class="art" aria-hidden="true"><span>Photo coming soon</span></div><h3>Velour Hoodie</h3><p>Soft pile, deep hood</p><strong>Coming soon · February 2027</strong></article>
-    <article class="item"><div class="art" aria-hidden="true"><span>Photo coming soon</span></div><h3>Pretty White</h3><p>For people who 2 pretty 4 lame things</p><strong>Coming soon · February 2027</strong></article>
-    <article class="item"><div class="art" aria-hidden="true"><span>Photo coming soon</span></div><h3>Noir Hoodie</h3><p>Details coming soon</p><strong>Coming soon · February 2027</strong></article>
-    <article class="item"><div class="art" aria-hidden="true"><span>Photo coming soon</span></div><h3>Grillz Overshirt</h3><p>Details coming soon</p><strong>Coming soon · February 2027</strong></article>
-    <article class="item"><div class="art" aria-hidden="true"><span>Photo coming soon</span></div><h3>Jogger Pants</h3><p>Details coming soon</p><strong>Coming soon · February 2027</strong></article>
+    <article class="item"><div class="art" aria-hidden="true"><span>Photo coming soon</span></div><h3>Noir Overshirt</h3><p>Boxy fit, white heart print on the back</p><strong>Coming soon · February 2027</strong></article>
+    <article class="item"><div class="art" aria-hidden="true"><span>Photo coming soon</span></div><h3>Velour Hoodie</h3><p>Soft pile hoodie, skull print on the back</p><strong>Coming soon · February 2027</strong></article>
+    <article class="item"><div class="art" aria-hidden="true"><span>Photo coming soon</span></div><h3>Pretty White</h3><p>White hoodie, slogan print on the back</p><strong>Coming soon · February 2027</strong></article>
+    <article class="item"><div class="art" aria-hidden="true"><span>Photo coming soon</span></div><h3>Noir Hoodie</h3><p>Black hoodie, white heart print on the back</p><strong>Coming soon · February 2027</strong></article>
+    <article class="item"><div class="art" aria-hidden="true"><span>Photo coming soon</span></div><h3>Grillz Overshirt</h3><p>Boxy fit, close-up smile print on the back</p><strong>Coming soon · February 2027</strong></article>
+    <article class="item"><div class="art" aria-hidden="true"><span>Photo coming soon</span></div><h3>Jogger Pants</h3><p>Black joggers, drawstring waist, ribbed cuffs</p><strong>Coming soon · February 2027</strong></article>
     <article class="item tease"><div class="bl" role="img" aria-label="Coming soon" style="--x1:30%;--y1:35%;--x2:75%;--y2:75%"><span>Coming soon</span></div></article>
     <article class="item tease"><div class="bl" role="img" aria-label="Coming soon" style="--x1:70%;--y1:30%;--x2:25%;--y2:70%"><span>Coming soon</span></div></article>
     <article class="item tease"><div class="bl" role="img" aria-label="Coming soon" style="--x1:45%;--y1:65%;--x2:65%;--y2:25%"><span>Coming soon</span></div></article>
@@ -208,7 +222,7 @@ nav{padding-bottom:1.6rem}
     <button class="btn">Join the list</button>
   </form>
   <p id="msg" role="status"></p>
-  <p class="note">We only use your email to tell you about drops. <a href="#privacy">Privacy policy</a></p>
+  <p class="note">By joining, you agree to get emails from CossWear about new drops. We use your email for nothing else, and you can ask us to stop at any time. <a href="#privacy">Privacy policy</a></p>
 </section>
 </main>
 <a id="back" href="#home" aria-label="Back to home"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg></a>
@@ -221,10 +235,12 @@ nav{padding-bottom:1.6rem}
   <h3>What we collect</h3>
   <ul>
     <li><strong>Joining the list:</strong> your email address. The sign-up form is not connected yet, so for now nothing you type there is saved or sent anywhere. When it is connected, your email will be stored with the email service we choose, and we will name that service here before we start collecting.</li>
-    <li><strong>Ordering:</strong> ordering is not open yet, so nothing you type in the checkout form is sent or saved. When ordering opens, we will list here what we collect and how we receive it.</li>
+    <li class="sb-off"><strong>Ordering:</strong> ordering is not open yet, so nothing you type in the checkout form is sent or saved. When ordering opens, we will list here what we collect and how we receive it.</li>
+    <li class="sb-on"><strong>Your account:</strong> your name, birth date, email address and a password. We never see your password in readable form. Your birth date is used only to check that you are 18 or older.</li>
+    <li class="sb-on"><strong>Your orders:</strong> the items and sizes, your name, phone number, delivery address, city, postal code, optional notes, and the status and tracking number of each order.</li>
     <li><strong>Your bag:</strong> the items you add are kept in your own browser on your own device so they are still there when you come back. We do not receive them unless you place an order.</li>
   </ul>
-  <p>Accounts and log in are not open yet, so we do not collect passwords, birth dates or account details. If we open accounts, we will update this page before we start collecting that information.</p>
+  <p class="sb-off">Accounts and log in are not open yet, so we do not collect passwords, birth dates or account details. If we open accounts, we will update this page before we start collecting that information.</p>
 
   <h3>What we do not do</h3>
   <ul>
@@ -244,12 +260,14 @@ nav{padding-bottom:1.6rem}
   <h3>Who else can see it</h3>
   <ul>
     <li><strong>Couriers:</strong> when we ship an order, we give the courier your name, phone number and address so they can deliver it.</li>
+    <li class="sb-on"><strong>Our service provider:</strong> Supabase hosts our database and the sign-in system. Your account and order details are stored on their servers, which may be outside Indonesia. A code delivery network (jsDelivr) sends the sign-in code to your browser and can see your IP address when it does.</li>
+    <li><strong>Fonts:</strong> this website loads its font from Google Fonts, so Google can see your IP address when the page loads.</li>
     <li><strong>This website’s host:</strong> the service that hosts this page may keep ordinary technical records such as visit times, as most websites do.</li>
   </ul>
   <p>We do not share your information with anyone else unless the law requires it.</p>
 
   <h3>How long we keep it</h3>
-  <p>We keep email sign-ups until you ask us to remove you. We keep order details for as long as we need them to deliver your order, handle returns and meet legal and bookkeeping duties, and then delete them.</p>
+  <p>We keep email sign-ups until you ask us to remove you. <span class="sb-on">We keep your account until you ask us to delete it.</span> We keep order details for as long as we need them to deliver your order, handle returns and meet legal and bookkeeping duties, and then delete them.</p>
 
   <h3>Your choices</h3>
   <p>Under Indonesian law on personal data protection (UU No. 27 Tahun 2022) you can ask us to:</p>
@@ -262,7 +280,7 @@ nav{padding-bottom:1.6rem}
   <p>Contact details will be added here before we start collecting any information.</p>
 
   <h3>Children</h3>
-  <p>This website is meant for adults. If you are under 18, please ask a parent or guardian before sending us your details.</p>
+  <p>This website is meant for adults. <span class="sb-on">Accounts are only for people aged 18 or older.</span> If you are under 18, please ask a parent or guardian before sending us your details.</p>
 
   <h3>Changes</h3>
   <p>If we change how we handle your information, we will update this page and the date at the top.</p>
@@ -331,6 +349,7 @@ nav{padding-bottom:1.6rem}
   <table>
     <tr><th>Name</th><th>What it does</th><th>How long</th></tr>
     <tr><td>cw-cart</td><td>Remembers the items in your bag so they are still there when you come back.</td><td>Until you remove the items, place an order, or clear your browser data.</td></tr>
+    <tr class="sb-on"><td>sb-…-auth-token</td><td>Keeps you logged in to your account. It is sent to our sign-in provider (Supabase) to check who you are.</td><td>Until you log out or clear your browser data.</td></tr>
     <tr><td>cw-cookie-ok</td><td>Remembers that you have seen the cookie notice so we do not show it every time.</td><td>Until you clear your browser data.</td></tr>
   </table>
   <p>Both are kept in your own browser. We do not receive them, and they are not used to identify you.</p>
@@ -399,20 +418,34 @@ nav{padding-bottom:1.6rem}
   <p>Keep your details and see your orders in one place.</p>
   <form id="l-form">
     <label id="l-name-row" hidden>Full name<input name="name" autocomplete="name"></label>
-    <label id="l-dob-row" hidden>Birth date<input type="date" name="birthdate" autocomplete="bday"></label>
+    <div id="l-dob-row" hidden role="group" aria-labelledby="l-dob-lab"><span id="l-dob-lab">Birth date</span><div class="dob"><select id="dob-d" aria-label="Day" autocomplete="bday-day"></select><select id="dob-m" aria-label="Month" autocomplete="bday-month"></select><select id="dob-y" aria-label="Year" autocomplete="bday-year"></select></div><input type="hidden" name="birthdate"></div>
     <label>Email<input type="email" name="email" required autocomplete="email"></label>
     <label>Password<input type="password" id="l-pass" name="password" required minlength="8" autocomplete="current-password"></label>
     <label class="chk"><input type="checkbox" id="l-show">Show password</label>
     <button class="btn" type="submit" id="l-btn">Log in</button>
     <button class="rm" type="button" id="l-forgot">Forgot password?</button>
+    <p id="l-note" hidden>By creating an account you agree to our <a href="#terms">Terms</a> and <a href="#privacy">Privacy policy</a>. You must be 18 or older.</p>
     <p id="l-msg" role="status"></p>
   </form>
-  <p><span id="l-alt">New to CossWear?</span> <button class="rm" type="button" id="l-switch">Create an account</button></p>
+  <form id="r-form">
+    <label>New password<input type="password" id="r-pass" required minlength="8" autocomplete="new-password"></label>
+    <button class="btn" type="submit">Save new password</button>
+    <p id="r-msg" role="status"></p>
+  </form>
+  <p id="l-switch-row"><span id="l-alt">New to CossWear?</span> <button class="rm" type="button" id="l-switch">Create an account</button></p>
+</section>
+<section id="account" class="wrap">
+  <h2>Your account</h2>
+  <p id="a-who"></p>
+  <p id="a-msg" role="status"></p>
+  <h3>Your orders</h3>
+  <div id="a-orders"></div>
+  <p><button class="rm" type="button" id="a-out">Log out</button></p>
 </section>
 <section id="checkout" class="wrap">
   <h2>Checkout</h2>
   <div class="co">
-    <div><h3>Your bag</h3><div id="lines"></div><p id="total"></p><p>Shipping cost is not included. Ordering is not open yet, so nothing on this page is sent or saved.</p></div>
+    <div><h3>Your bag</h3><div id="lines"></div><p id="total"></p><p>Shipping cost is not included. <span class="sb-off">Ordering is not open yet, so nothing on this page is sent or saved.</span><span class="sb-on">This is a pre-order. We confirm it after you place it, and you can follow its status in your account.</span></p></div>
     <form id="co-form">
       <h3>Delivery details</h3>
       <label>Full name<input name="name" required autocomplete="name"></label>
@@ -421,7 +454,7 @@ nav{padding-bottom:1.6rem}
       <label>City<input name="city" required autocomplete="address-level2"></label>
       <label>Postal code<input name="zip" inputmode="numeric" autocomplete="postal-code"></label>
       <label>Notes (optional)<textarea name="notes" rows="2"></textarea></label>
-      <button class="btn" type="submit">Ordering opens with the drop</button>
+      <button class="btn" type="submit" id="co-btn">Ordering opens with the drop</button>
       <p id="co-msg" role="status"></p>
       <p class="note">We use these details only to process and deliver your order. By ordering you agree to our <a href="#terms">Terms</a> and <a href="#refunds">Refund policy</a>. <a href="#privacy">Privacy policy</a></p>
     </form>
@@ -432,7 +465,6 @@ nav{padding-bottom:1.6rem}
   <div>
     <h2 id="p-name"></h2><strong id="p-price"></strong><hr>
     <p>Overview</p><p id="p-info"></p><hr>
-    <p>Color</p><div class="pick"><button type="button">Color 1</button><button type="button">Color 2</button><button type="button">Color 3</button></div>
     <p>Size</p><div class="pick" id="p-sizes"></div>
     <details><summary>Size chart</summary><div id="p-chart"></div></details>
     <a class="btn" id="notify" href="#join">Be first to the next drop</a>
@@ -496,7 +528,7 @@ function route(){var sub=['#shop','#t-shirt','#outerwear','#pants'].indexOf(loca
 var name={'#t-shirt':'T-shirt','#outerwear':'Outerwear','#pants':'Pants'}[location.hash];document.body.classList.toggle('cat',!!name);if(name){document.querySelector('#cat h2').textContent=name;document.querySelector('#cat .grid').innerHTML=((typeof lists!=='undefined'&&lists[name])||[]).map(function(it){return '<article class="item"><div class="art">Coming soon</div><h3>'+it[0]+'</h3>'+(it[0]==='Coming soon'?'':'<p>'+(it[2]||'Details coming soon')+'</p><strong>'+'Coming soon · February 2027'+'</strong>')+'</article>'}).join('')}if(sub||location.hash==='#home')window.scrollTo(0,0)}
 window.addEventListener('hashchange',route);
 route();
-var lists={'T-shirt':[['Noir Overshirt','','Heavy cotton twill, relaxed cut','',''],['Grillz Overshirt','','','',''],['Coming soon']],'Outerwear':[['Velour Hoodie','','Soft pile, deep hood',''],['Pretty White','','For people who 2 pretty 4 lame things','',''],['Noir Hoodie','','','','']],'Pants':[['Tailored Trousers','','Straight leg, pressed crease','',''],['Jogger Pants','','','',''],['Coming soon']]};
+var lists={'T-shirt':[['Noir Overshirt','','Boxy fit, white heart print on the back','',''],['Grillz Overshirt','','Boxy fit, close-up smile print on the back','',''],['Coming soon']],'Outerwear':[['Velour Hoodie','','Soft pile hoodie, skull print on the back',''],['Pretty White','','White hoodie, slogan print on the back','',''],['Noir Hoodie','','Black hoodie, white heart print on the back','','']],'Pants':[['Tailored Trousers','','Straight leg, pressed crease','',''],['Jogger Pants','','Black joggers, drawstring waist, ribbed cuffs','',''],['Coming soon']]};
 var cart=[],cur=null;try{cart=JSON.parse(localStorage.getItem('cw-cart'))||[]}catch(e){cart=[]}
 if(!Array.isArray(cart))cart=[];
 function save(){try{localStorage.setItem('cw-cart',JSON.stringify(cart))}catch(e){}}
@@ -508,8 +540,14 @@ document.getElementById('total').textContent=cart.length?'Total: '+money(sum)+(u
 function checkoutRoute(){var on=location.hash==='#checkout';document.body.classList.toggle('checkout',on);if(on){document.body.classList.add('sub');drawCart();document.getElementById('co-msg').textContent='';window.scrollTo(0,0)}}
 window.addEventListener('hashchange',checkoutRoute);
 drawCart();checkoutRoute();
-document.getElementById('co-form').addEventListener('submit',function(e){e.preventDefault();document.getElementById('co-msg').textContent='Ordering is not open yet. Nothing was sent or saved.'});
-function setMode(r){document.getElementById('l-title').textContent=r?'Create an account':'Log in';document.getElementById('l-btn').textContent=r?'Create account':'Log in';document.getElementById('l-name-row').hidden=!r;var dob=document.querySelector('#l-dob-row input');document.getElementById('l-dob-row').hidden=!r;dob.required=r;dob.max=new Date().toISOString().slice(0,10);document.querySelector('#l-name-row input').required=r;document.getElementById('l-alt').textContent=r?'Already have an account?':'New to CossWear?';document.getElementById('l-switch').textContent=r?'Log in':'Create an account';document.getElementById('l-forgot').hidden=r;document.getElementById('l-pass').autocomplete=r?'new-password':'current-password';document.getElementById('l-msg').textContent=''}
+
+(function(){var d=document.getElementById('dob-d'),m=document.getElementById('dob-m'),y=document.getElementById('dob-y'),h=document.querySelector('#l-dob-row [name=birthdate]');if(!d)return;
+function opt(sel,v,t){var o=document.createElement('option');o.value=v;o.textContent=t;sel.appendChild(o)}
+opt(d,'','Day');for(var i=1;i<=31;i++)opt(d,i<10?'0'+i:''+i,''+i);
+opt(m,'','Month');['January','February','March','April','May','June','July','August','September','October','November','December'].forEach(function(n,i){opt(m,i<9?'0'+(i+1):''+(i+1),n)});
+opt(y,'','Year');var cy=new Date().getFullYear();for(var j=cy;j>=cy-100;j--)opt(y,''+j,''+j);
+[d,m,y].forEach(function(e){e.value='';e.addEventListener('change',function(){if(!d.value||!m.value||!y.value){h.value='';return}var dt=new Date(+y.value,+m.value-1,+d.value);if(dt.getMonth()!=+m.value-1){d.value='';h.value='';d.focus();return}h.value=y.value+'-'+m.value+'-'+d.value})})})();
+function setMode(r){document.getElementById('l-title').textContent=r?'Create an account':'Log in';document.getElementById('l-btn').textContent=r?'Create account':'Log in';document.getElementById('l-name-row').hidden=!r;document.getElementById('l-dob-row').hidden=!r;['d','m','y'].forEach(function(k){document.getElementById('dob-'+k).required=r});document.querySelector('#l-name-row input').required=r;document.getElementById('l-alt').textContent=r?'Already have an account?':'New to CossWear?';document.getElementById('l-switch').textContent=r?'Log in':'Create an account';document.getElementById('l-forgot').hidden=r;document.getElementById('l-note').hidden=!(r&&window.__sb);document.getElementById('l-pass').autocomplete=r?'new-password':'current-password';document.getElementById('l-msg').textContent=''}
 var LEG={'#privacy':'pg-privacy','#terms':'pg-terms','#cookies':'pg-cookies','#refunds':'pg-refunds'};
 function legalRoute(){var k=LEG[location.hash];Object.keys(LEG).forEach(function(h){document.body.classList.toggle(LEG[h],h===location.hash)});if(k){document.body.classList.add('sub');window.scrollTo(0,0)}}
 window.addEventListener('hashchange',legalRoute);
@@ -522,8 +560,76 @@ window.addEventListener('hashchange',loginRoute);
 loginRoute();
 document.getElementById('l-switch').onclick=function(){setMode(document.getElementById('l-name-row').hidden)};
 document.getElementById('l-show').onchange=function(){document.getElementById('l-pass').type=this.checked?'text':'password'};
-document.getElementById('l-forgot').onclick=function(){document.getElementById('l-msg').textContent='Password reset isn’t available yet.'};
-document.getElementById('l-form').addEventListener('submit',function(e){e.preventDefault();document.getElementById('l-msg').textContent='Accounts aren’t open yet, so nothing was saved and you were not logged in.'});
+
+
+
+/* ---------- Accounts and orders (Supabase). Dormant until both values below are filled in. ---------- */
+var SB_URL='https://lzywvswyhccbtwsvhghm.supabase.co',SB_KEY='sb_publishable_kjGl-fyUd7agpO3gdfr2Cw_y-xYfoKY';
+(function(){
+var sb=null,user=null,flash='';
+var $=function(i){return document.getElementById(i)};
+var STAT={pending:'Received. Waiting for our confirmation',confirmed:'Confirmed',awaiting_payment:'Waiting for payment',paid:'Paid',in_production:'In production',shipped:'Shipped',delivered:'Delivered',cancelled:'Cancelled'};
+function say(id,t){$(id).textContent=t}
+function home(){return location.origin+location.pathname}
+function paintUser(){var a=document.querySelector('a.cart.user');if(!a)return;a.setAttribute('href',user?'#account':'#login');a.setAttribute('aria-label',user?'Your account':'Log in');
+ var fl=document.querySelector('.f-col a[href="#login"]');if(fl){fl.setAttribute('href',user?'#account':'#login');fl.textContent=user?'Your account':'Log in'}}
+function who(){if(!user)return '';var n=user.user_metadata&&user.user_metadata.full_name;return (n?n+' · ':'')+user.email}
+function renderOrders(rows){var box=$('a-orders');box.textContent='';
+ if(!rows.length){var p=document.createElement('p');p.textContent='No orders yet.';box.appendChild(p);return}
+ rows.forEach(function(o){var d=document.createElement('div'),a=document.createElement('div'),b=document.createElement('span'),c=document.createElement('div'),e=document.createElement('div');d.className='ord';
+  a.className='no';a.textContent=o.order_no;b.className='st';b.textContent=STAT[o.status]||o.status;
+  c.textContent=(o.items||[]).map(function(i){return String(i.name)+' ('+String(i.size)+')'}).join(', ');
+  e.className='meta';var dt=new Date(o.created_at);e.textContent='Ordered '+dt.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+  d.appendChild(a);d.appendChild(b);d.appendChild(c);d.appendChild(e);
+  if(o.resi){var t=document.createElement('div');t.textContent='Courier: '+(o.courier||'-')+' · Tracking number: '+o.resi;d.appendChild(t)}
+  box.appendChild(d)})}
+function loadOrders(){if(!sb||!user)return;say('a-who',who());
+ sb.from('orders').select('order_no,items,status,courier,resi,created_at').order('created_at',{ascending:false}).then(function(r){
+  if(r.error){say('a-msg','We could not load your orders. Please try again.');return}renderOrders(r.data||[])})}
+function accountRoute(){var on=location.hash==='#account';
+ if(on&&window.__sb&&!user&&sb){location.hash='#login';return}
+ document.body.classList.toggle('account',on&&!!window.__sb);
+ if(on&&window.__sb){document.body.classList.add('sub');say('a-msg',flash);flash='';window.scrollTo(0,0);loadOrders()}}
+function wire(){
+ $('co-btn').textContent='Place pre-order';
+ var nm=document.querySelector('#co-form [name=name]');
+ $('l-form').addEventListener('submit',function(e){e.preventDefault();var f=e.target,reg=!$('l-name-row').hidden,email=f.email.value.trim(),pw=f.password.value,btn=$('l-btn');say('l-msg','');
+  if(reg){var bd=f.birthdate.value,age=18;if(bd){var d=new Date(bd),n=new Date();age=n.getFullYear()-d.getFullYear()-((n.getMonth()<d.getMonth()||(n.getMonth()==d.getMonth()&&n.getDate()<d.getDate()))?1:0)}
+   if(!bd||age<18){say('l-msg','You must be 18 or older to create an account.');return}
+   btn.disabled=true;sb.auth.signUp({email:email,password:pw,options:{emailRedirectTo:home(),data:{full_name:f.name.value.trim(),birthdate:bd}}}).then(function(r){btn.disabled=false;
+    if(r.error){say('l-msg',/already|registered/i.test(r.error.message)?'That email already has an account. Try logging in.':'We could not create the account. '+r.error.message);return}
+    if(r.data&&r.data.session){location.hash='#account'}else{say('l-msg','Almost done. We sent a link to '+email+'. Open it to confirm your email, then log in.')}})}
+  else{btn.disabled=true;sb.auth.signInWithPassword({email:email,password:pw}).then(function(r){btn.disabled=false;
+    if(r.error){say('l-msg',/not confirmed/i.test(r.error.message)?'Please confirm your email first. Check your inbox for our link.':'Wrong email or password.');return}
+    f.password.value='';location.hash=sessionStorage.getItem('cw-after')==='checkout'?'#checkout':'#account';sessionStorage.removeItem('cw-after')})}});
+ $('l-forgot').onclick=function(){var em=document.querySelector('#l-form [name=email]').value.trim();if(!em){say('l-msg','Type your email above first.');return}
+  sb.auth.resetPasswordForEmail(em,{redirectTo:home()}).then(function(){say('l-msg','If that email has an account, we sent a link to reset the password.')})};
+ $('r-form').addEventListener('submit',function(e){e.preventDefault();sb.auth.updateUser({password:$('r-pass').value}).then(function(r){
+  if(r.error){say('r-msg','We could not save the password. '+r.error.message);return}$('login').classList.remove('reset');flash='Your password was changed.';location.hash='#account'})});
+ $('a-out').onclick=function(){sb.auth.signOut().then(function(){user=null;paintUser();location.hash='#home'})};
+ $('co-form').addEventListener('submit',function(e){e.preventDefault();var f=e.target,btn=$('co-btn');say('co-msg','');
+  if(!user){sessionStorage.setItem('cw-after','checkout');var m=$('co-msg');m.textContent='Please ';var a=document.createElement('a');a.href='#login';a.textContent='log in or create an account';m.appendChild(a);m.appendChild(document.createTextNode(' first, so the order is saved to your account. Your bag will wait.'));return}
+  if(!cart.length){say('co-msg','Your bag is empty.');return}
+  var total=cart.every(function(i){return i.price>0})?cart.reduce(function(a,i){return a+i.price},0):null;
+  var row={items:cart.map(function(i){return {name:i.name,size:i.size,price:i.price||null}}),total:total,recipient:f.name.value.trim(),phone:f.phone.value.trim(),address:f.address.value.trim(),city:f.city.value.trim(),zip:f.zip.value.trim()||null,notes:f.notes.value.trim()||null};
+  btn.disabled=true;sb.from('orders').insert(row).select('order_no').single().then(function(r){btn.disabled=false;
+   if(r.error||!r.data){say('co-msg','We could not place your order. Nothing was charged. Please try again.');return}
+   cart=[];save();drawCart();f.reset();flash='Order '+r.data.order_no+' received. We will confirm it and the status will update below.';location.hash='#account'})});
+ window.addEventListener('hashchange',accountRoute)}
+function dormant(){
+ $('l-forgot').onclick=function(){say('l-msg','Password reset isn’t available yet.')};
+ $('l-form').addEventListener('submit',function(e){e.preventDefault();say('l-msg','Accounts aren’t open yet, so nothing was saved and you were not logged in.')});
+ $('co-form').addEventListener('submit',function(e){e.preventDefault();say('co-msg','Ordering is not open yet. Nothing was sent or saved.')})}
+function init(){if(!SB_URL||!SB_KEY){dormant();return}window.__sb=true;document.body.classList.add('sb');
+ var sc=document.createElement('script');sc.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2';
+ sc.onerror=function(){window.__sb=false;document.body.classList.remove('sb')};
+ sc.onload=function(){sb=window.supabase.createClient(SB_URL,SB_KEY);wire();
+  sb.auth.onAuthStateChange(function(ev,sess){user=sess?sess.user:null;setTimeout(function(){paintUser();if(ev==='PASSWORD_RECOVERY'){$('login').classList.add('reset');location.hash='#login';loginRoute()}accountRoute()},0)});
+  sb.auth.getSession().then(function(r){user=r.data.session?r.data.session.user:null;paintUser();accountRoute()})};
+ document.head.appendChild(sc)}
+init();
+})();
+
 var looks={'Noir Overshirt':['--tee-front','--tee-back','#fff'],'Pretty White':['--pw-front','--pw-back','#fff'],'Grillz Overshirt':['--grillz-front','--grillz-back','#fff'],'Noir Hoodie':['--cwh-front','--cwh-back','#fff'],'Velour Hoodie':['--hoodie-front','--hoodie-back','#ffffff'],'Jogger Pants':['--jog-front',null,'#fff'],'Noir Hoodie Board':['--cwh-back','--cwh-front','#fff'],'Velour Hoodie Board':['--hoodie-back','--hoodie-front','#ffffff']};
 var soldOut={};
 function slideCount(p){return p.classList.contains('empty')||p.classList.contains('single')?1:2}
@@ -542,7 +648,7 @@ document.addEventListener('keydown',function(e){var t=e.target;if(e.key==='Enter
 function tbl(cap,head,rows){return '<table class="sc"><caption>'+cap+'</caption><thead><tr>'+head.map(function(h){return '<th scope="col">'+h+'</th>'}).join('')+'</tr></thead><tbody>'+rows.map(function(r){return '<tr><th scope="row">'+r[0]+'</th>'+r.slice(1).map(function(c){return '<td>'+c+'</td>'}).join('')+'</tr>'}).join('')+'</tbody></table>'}
 function chartHTML(n){var tee=tbl('Garment size, laid flat (cm)',['Size','Chest width (LD)','Length (PB)','Sleeve'],[['S','54','67','25'],['M','57','69','26'],['L','60','71','27']]),chest=tbl('Body chest (cm)',['Size','Chest circumference (LD)'],[['S','100–110'],['M','105–114'],['L','110–118']]),waist=tbl('Body waist (cm)',['Size','Waist circumference'],[['S','61–69'],['M','69–81'],['L','81–89']]),note='<p class="scn">Sizes are a guide and can differ by 1–2 cm. Between two sizes, choose the larger one.</p>';
 if(/hoodie|outerwear/i.test(n))return chest+'<p class="scn">Hoodie garment measurements coming soon.</p>'+note;if(/jogger/i.test(n))return tbl('Garment size, elastic waist as worn (cm)',['Size','Waist','Length','Trouser size'],[['S','84','90','27–28'],['M','90','94','29–31'],['L','97','98','32–36']])+'<p class="scn">The waistband is elastic and stretches about 10 cm. Measurements can differ by 1–2 cm.</p>'+note;if(/trouser|pants/i.test(n))return waist+'<p class="scn">Pants length measurements coming soon.</p>'+note;return tee+chest+note}
-var known={'grillz-overshirt':['Grillz Overshirt','','Details coming soon.','S M L',''],'noir-hoodie':['Noir Hoodie','','Details coming soon.','S M L',''],'pretty-white':['Pretty White','','For people who 2 pretty 4 lame things','S M L',''],'noir-overshirt':['Noir Overshirt','','Heavy cotton twill, relaxed cut','S M L',''],'jogger-pants':['Jogger Pants','','Details coming soon.','S M L',''],'tailored-trousers':['Tailored Trousers','','Straight leg, pressed crease','M L',''],'velour-hoodie':['Velour Hoodie','','Soft pile, deep hood','S M L','']};
+var known={'noir-overshirt':['Noir Overshirt','','A black overshirt cut boxy and relaxed, with a dropped shoulder and a short sleeve. A small CossWear Life mark sits on the chest. The back carries a large white anatomical heart across the upper back.','S M L',''],'grillz-overshirt':['Grillz Overshirt','','A black overshirt in the same boxy, relaxed cut with a dropped shoulder. The front is kept quiet with a small CossWear Life mark on the chest. The back is a large black and white close-up of a smile.','S M L',''],'velour-hoodie':['Velour Hoodie','','An oversized black hoodie with a soft pile finish, a deep hood, a front pocket and ribbed cuffs. The front is plain. A grey skull with folded hands is printed on the right side of the back.','S M L',''],'pretty-white':['Pretty White','','A relaxed white hoodie with a hood and a front pocket. A small CossWear Life mark sits on the chest. The back is printed in black capitals: 2 pretty, 4 lame things.','S M L',''],'noir-hoodie':['Noir Hoodie','','An oversized black hoodie with a deep hood, a front pocket and ribbed cuffs. A small CossWear Life mark sits on the chest. A large white anatomical heart is printed across the back.','S M L',''],'jogger-pants':['Jogger Pants','','Black joggers with an elastic drawstring waist, a tapered leg and ribbed ankle cuffs. A small CossWear Life mark sits on the upper leg. The back is left plain.','S M L',''],'tailored-trousers':['Tailored Trousers','','Straight-leg trousers with a pressed crease. Photos and full details will be added when the pieces are ready.','M L','']};
 function slug(t){return t.toLowerCase().replace(/ /g,'-')}
 function product(){document.querySelectorAll('.art').forEach(function(a){if(a.querySelector('.track'))return;[].slice.call(a.childNodes).forEach(function(n){if(!(n.classList&&n.classList.contains('sold')))a.removeChild(n)});a.removeAttribute('aria-hidden');a.insertAdjacentHTML('beforeend','<div class="track" tabindex="0" aria-label="Photos"><div class="slide">Coming soon</div><div class="slide">Coming soon</div></div><button class="arr prev" type="button" aria-label="Previous photo">‹</button><button class="arr next" type="button" aria-label="Next photo">›</button><span class="cnt">1 / 2</span>')});
 document.querySelectorAll('article').forEach(function(x){var h=x.querySelector('h3'),a=x.querySelector('.art');if(h&&a)dress(a,h.textContent)});
@@ -572,5 +678,3 @@ document.getElementById('f').addEventListener('submit',function(e){
 </script>
 </body>
 </html>
-
-</body></html>
